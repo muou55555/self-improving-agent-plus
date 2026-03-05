@@ -1,0 +1,62 @@
+<!-- Self-Improving-Agent-Plus: Error Record Template -->
+
+## [ERR-YYYYMMDD-NNN] Title
+
+**Logged**: YYYY-MM-DDTHH:MM:SSZ
+**Priority**: high|medium|low
+**Status**: pending|resolved
+**Area**: infra|docs|config|workflow|other
+**Agent**: master-bot|tech-bot|data-bot|writer-bot|life-bot|finance-bot
+**Confidence**: high|medium|low
+
+### Summary
+Brief description of the error (1-2 sentences).
+
+### Details
+Detailed explanation of what went wrong.
+
+### Error Output
+```
+Actual error message or output
+```
+
+### Root Cause
+Why the error occurred.
+
+### Solution
+```bash
+# Command, code, or approach to fix it
+# Or: What should have been done instead
+```
+
+### Scope
+When this applies:
+- Specific tasks or scenarios
+- Specific tools or systems
+- Limitations or constraints
+
+### Lessons Learned
+Key takeaways:
+- What to avoid
+- What to check before doing this
+- Best practices to follow
+
+### Verification Method
+```bash
+# How to verify the fix works
+# Or: How to verify this error won't recur
+```
+
+### Suggested Action
+What should be done next:
+- Update documentation
+- Configure system
+- Add validation or checks
+
+### Metadata
+- Source: command_failure|tool_error|api_error|runtime_error
+- Related Files: path/to/file1, path/to/file2
+- Tags: tag1, tag2, tag3
+- See Also: ERR-YYYYMMDD-NNN, LRN-YYYYMMDD-NNN
+- Confidence: high|medium|low
+- Target_Knowledge: knowledge/path/to/file.md

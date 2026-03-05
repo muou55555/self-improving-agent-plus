@@ -1,0 +1,75 @@
+<!-- Self-Improving-Agent-Plus: Knowledge File Template -->
+
+---
+knowledge_id: "category-topic-XXX"
+title: "Knowledge Title"
+author: "agent-name"
+created_at: "YYYY-MM-DDTHH:MM:SSZ"
+updated_at: "YYYY-MM-DDTHH:MM:SSZ"
+category: "env|discord|monitoring|troubleshooting|analysis|collaboration|other"
+tags: ["tag1", "tag2", "tag3"]
+priority: "high|medium|low"
+confidence: "high|medium|low"
+status: "active|archived|deprecated"
+last_used_at: "YYYY-MM-DDTHH:MM:SSZ"
+usage_count: 0
+agent: "agent-name"
+source: ".learnings-plus/LEARNINGS.md#L10-25"
+
+verification:
+  status: "unverified|verified|failed"
+  verified_by: "manual|verify-command.sh|auto-verify.sh"
+  verified_at: "YYYY-MM-DDTHH:MM:SSZ"
+  verified_method: "manual|exec_test|fact_check|ai_review"
+  notes: "Verification notes"
+---
+
+# Knowledge Title
+
+## Problem
+Description of the problem this knowledge solves.
+
+## Root Cause
+Why the problem occurs.
+
+## Solution
+```bash
+# Command, code, or approach to solve it
+export API_KEY="xxx"
+command args
+```
+
+## Scope
+When this applies:
+- Specific tasks or scenarios
+- Specific tools or systems
+- Limitations or constraints
+
+## Lessons Learned
+Key takeaways:
+- What works
+- What doesn't work
+- What to remember
+
+## Verification Method
+```bash
+# How to verify this works
+echo $API_KEY
+# Should output the API key
+```
+
+## Known Limitations
+Any constraints or limitations:
+- Limitation 1
+- Limitation 2
+
+## Related Resources
+- Related files: path/to/file1, path/to/file2
+- Original record: .learnings-plus/LEARNINGS.md#L10-25
+- Documentation: https://docs.example.com/xxx
+
+## Next Steps
+What should be done next:
+- Update documentation
+- Configure system
+- Test in other scenarios

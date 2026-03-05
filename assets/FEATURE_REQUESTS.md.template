@@ -1,0 +1,64 @@
+<!-- Self-Improving-Agent-Plus: Feature Request Template -->
+
+## [FEAT-YYYYMMDD-NNN] Title
+
+**Logged**: YYYY-MM-DDTHH:MM:SSZ
+**Priority**: high|medium|low
+**Status**: pending|in-progress|completed|rejected
+**Area**: infra|docs|config|workflow|other
+**Agent**: master-bot|tech-bot|data-bot|writer-bot|life-bot|finance-bot
+**Confidence**: high|medium|low
+
+### Summary
+Brief description of the requested feature (1-2 sentences).
+
+### Details
+Detailed explanation of what is needed and why.
+
+### Use Cases
+When this would be useful:
+- Scenario 1
+- Scenario 2
+- Scenario 3
+
+### Requirements
+What the feature should do:
+- Requirement 1
+- Requirement 2
+- Requirement 3
+
+### Existing Workarounds
+How this is currently being done (if any):
+- Workaround 1
+- Workaround 2
+
+### Proposed Implementation
+Suggested approach:
+- Implementation idea 1
+- Implementation idea 2
+
+### Dependencies
+What else is needed:
+- Other features
+- External tools
+- API access
+
+### Impact Analysis
+Effect of implementing this:
+- Benefits
+- Risks
+- Breaking changes
+
+### Suggested Priority
+Why this should be prioritized:
+- Urgency
+- Impact
+- Complexity
+
+### Metadata
+- Source: user_request|agent_suggestion|workflow_improvement
+- Related Files: path/to/file1, path/to/file2
+- Tags: tag1, tag2, tag3
+- See Also: FEAT-YYYYMMDD-NNN
+- Confidence: high|medium|low
+- Target_Knowledge: knowledge/path/to/file.md

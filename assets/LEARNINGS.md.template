@@ -1,0 +1,42 @@
+# Self-Improvement-Plus Learnings
+
+This file stores corrections, discoveries, and improvements from your interactions.
+
+## Format
+
+Each entry should follow this format:
+
+## [LRN-YYYYMMDD-XXX] Category
+
+**Logged**: YYYY-MM-DDTHH:MM:SSZ
+**Priority**: high/medium/low
+**Status**: pending/resolved
+**Area**: area_of_expertise
+**Agent**: bot_name
+
+### Summary
+Brief description of what happened.
+
+### Details
+Detailed explanation of the situation.
+
+### Root Cause
+What caused the issue?
+
+### Solution
+How it was resolved.
+
+### Scope
+What areas does this affect?
+
+### Lessons Learned
+Key takeaways.
+
+### Verification Method
+How to verify the solution works.
+
+### Metadata
+- Source: user_feedback/tool_failure/self_discovery
+- Tags: tag1, tag2
+- Confidence: high/medium/low
+- Target_Knowledge: path/to/knowledge.md
