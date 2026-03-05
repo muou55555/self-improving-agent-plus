@@ -4,8 +4,8 @@
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/../lib/utils.sh"
 
-WORKSPACE="${WORKSPACE:-/home/ubuntu/.openclaw/workspace-master}"
-LEARNINGS_DIR="$WORKSPACE/.learnings-plus"
+WORKSPACE="$(detect_workspace)"
+LEARNINGS_DIR="$(get_learnings_dir)"
 SKILLS_DIR="$WORKSPACE/skills"
 
 log_info "Extracting skills from learnings..."

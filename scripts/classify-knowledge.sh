@@ -4,9 +4,9 @@
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/../lib/utils.sh"
 
-WORKSPACE="${WORKSPACE:-/home/ubuntu/.openclaw/workspace-master}"
+WORKSPACE="$(detect_workspace)"
 PENDING_DIR="$WORKSPACE/.learnings-plus/pending"
-KNOWLEDGE_BASE="${KNOWLEDGE_BASE:-$HOME/.openclaw/knowledge}"
+KNOWLEDGE_BASE="$(get_knowledge_dir)"
 KNOWLEDGE_DIR="$KNOWLEDGE_BASE"
 
 log_info "Classifying pending knowledge..."

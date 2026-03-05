@@ -3,9 +3,11 @@
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/../lib/utils.sh"
+source "$SCRIPT_DIR/../lib/detect-workspace.sh"
 
-WORKSPACE="${WORKSPACE:-/home/ubuntu/.openclaw/workspace-master}"
-LEARNINGS_DIR="$WORKSPACE/.learnings-plus"
+# 自动检测当前 workspace
+WORKSPACE="$(detect_workspace)"
+LEARNINGS_DIR="$(get_learnings_dir)"
 PENDING_DIR="$LEARNINGS_DIR/pending"
 
 ensure_dir "$PENDING_DIR"
